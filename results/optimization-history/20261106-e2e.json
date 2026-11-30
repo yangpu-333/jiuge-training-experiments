@@ -1,0 +1,120 @@
+{
+  "lora": {
+    "pairs": [
+      {
+        "pair": 1,
+        "baseline_seconds": 360.7343565467745,
+        "optimized_seconds": 333.6422414807603,
+        "speed_ratio": 1.0812010941593453,
+        "scalar_failures": []
+      },
+      {
+        "pair": 2,
+        "baseline_seconds": 366.4382879510522,
+        "optimized_seconds": 336.59754530433565,
+        "speed_ratio": 1.0886540709016044,
+        "scalar_failures": []
+      },
+      {
+        "pair": 3,
+        "baseline_seconds": 366.13145500794053,
+        "optimized_seconds": 332.20614447724074,
+        "speed_ratio": 1.1021212614356806,
+        "scalar_failures": []
+      },
+      {
+        "pair": 4,
+        "baseline_seconds": 360.29024189710617,
+        "optimized_seconds": 334.1612575557083,
+        "speed_ratio": 1.0781927400337303,
+        "scalar_failures": []
+      },
+      {
+        "pair": 5,
+        "baseline_seconds": 360.02267506625503,
+        "optimized_seconds": 335.494067594409,
+        "speed_ratio": 1.073111896277998,
+        "scalar_failures": []
+      },
+      {
+        "pair": 6,
+        "baseline_seconds": 355.6803758991882,
+        "optimized_seconds": 334.4905809862539,
+        "speed_ratio": 1.0633494517258324,
+        "scalar_failures": []
+      }
+    ],
+    "baseline_seconds": 361.5495653947194,
+    "optimized_seconds": 334.4319728997846,
+    "baseline_processed_tokens_per_second": 1132.9013756463012,
+    "optimized_processed_tokens_per_second": 1224.7632798038126,
+    "speed_ratio": 1.0810855261828116,
+    "time_reduction_fraction": 0.07500380332452994,
+    "paired_bootstrap95": [
+      1.0718196715482982,
+      1.0911327816391636
+    ],
+    "use_fast": true,
+    "target_met_for_this_50_step_workload": false,
+    "scope": "fixed 50-step complete task only; not a long-run convergence claim"
+  },
+  "cpt": {
+    "pairs": [
+      {
+        "pair": 1,
+        "baseline_seconds": 404.5981434416026,
+        "optimized_seconds": 381.9984693704173,
+        "speed_ratio": 1.0591616875021317,
+        "scalar_failures": []
+      },
+      {
+        "pair": 2,
+        "baseline_seconds": 419.44539797864854,
+        "optimized_seconds": 382.3402155879885,
+        "speed_ratio": 1.0970475531421595,
+        "scalar_failures": []
+      },
+      {
+        "pair": 3,
+        "baseline_seconds": 393.34237352292985,
+        "optimized_seconds": 393.57805726118386,
+        "speed_ratio": 0.9994011766308973,
+        "scalar_failures": []
+      },
+      {
+        "pair": 4,
+        "baseline_seconds": 392.7550222016871,
+        "optimized_seconds": 374.91616984270513,
+        "speed_ratio": 1.0475809095309658,
+        "scalar_failures": []
+      },
+      {
+        "pair": 5,
+        "baseline_seconds": 388.05317204259336,
+        "optimized_seconds": 369.6325261052698,
+        "speed_ratio": 1.0498350243454426,
+        "scalar_failures": []
+      },
+      {
+        "pair": 6,
+        "baseline_seconds": 412.19160672836006,
+        "optimized_seconds": 378.04710874147713,
+        "speed_ratio": 1.0903181037425476,
+        "scalar_failures": []
+      }
+    ],
+    "baseline_seconds": 401.7309526526369,
+    "optimized_seconds": 380.0854244848403,
+    "baseline_processed_tokens_per_second": 1019.5878542477337,
+    "optimized_processed_tokens_per_second": 1077.6524791898114,
+    "speed_ratio": 1.056949113997556,
+    "time_reduction_fraction": 0.05388065824868804,
+    "paired_bootstrap95": [
+      1.0305819502616855,
+      1.0807600884275586
+    ],
+    "use_fast": true,
+    "target_met_for_this_50_step_workload": false,
+    "scope": "fixed 50-step complete task only; not a long-run convergence claim"
+  }
+}

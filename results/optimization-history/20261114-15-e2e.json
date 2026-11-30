@@ -1,0 +1,446 @@
+{
+  "rmsnorm_only_20261114": {
+    "pairs": [
+      {
+        "reference": 357.60944337397814,
+        "candidate": 309.1999415587634
+      },
+      {
+        "candidate": 310.24609402008355,
+        "reference": 277.7502718307078
+      },
+      {
+        "reference": 243.0222699455917,
+        "candidate": 236.8926851581782
+      },
+      {
+        "candidate": 240.83583481051028,
+        "reference": 239.36578762345016
+      },
+      {
+        "reference": 237.44514023698866,
+        "candidate": 235.20571459457278
+      },
+      {
+        "candidate": 235.22722335718572,
+        "reference": 243.90583727695048
+      }
+    ],
+    "reference_mean_s": 266.5164583812778,
+    "candidate_mean_s": 261.26791558321565,
+    "throughput_gain_percent": 2.00887383601851,
+    "time_reduction_percent": 1.9693128259094528,
+    "paired_bootstrap_95_speed_ratio": [
+      0.94938867777664,
+      1.0930352704553183
+    ],
+    "all_pairs_faster": false,
+    "mean_target_passed": false,
+    "ci_lower_target_passed": false,
+    "scope": "50-step fixed prepared-cache complete-task; local disk"
+  },
+  "full_stack_20261115": {
+    "pp2-tp4-cpt": {
+      "pairs": [
+        {
+          "baseline": 296.6508561000228,
+          "candidate": 265.16112838312984
+        },
+        {
+          "candidate": 294.635824944824,
+          "baseline": 312.66298469156027
+        },
+        {
+          "baseline": 317.6563191693276,
+          "candidate": 268.2082660552114
+        },
+        {
+          "candidate": 266.20358332805336,
+          "baseline": 297.62541889213026
+        },
+        {
+          "baseline": 305.5396153572947,
+          "candidate": 268.4047438967973
+        },
+        {
+          "candidate": 273.8635384645313,
+          "baseline": 313.68045233003795
+        }
+      ],
+      "baseline_mean_s": 307.30260775672895,
+      "candidate_mean_s": 272.74618084542453,
+      "throughput_gain_percent": 12.669811472406579,
+      "time_reduction_percent": 11.245080919931683,
+      "paired_bootstrap95_speed_ratio": [
+        1.0959921314567713,
+        1.155816900490412
+      ],
+      "mean_target_passed": false,
+      "ci_lower_target_passed": false,
+      "baseline": "attention-only adapted local, reference RMSNorm",
+      "storage": "complete synchronous native checkpoint on authorized container local disk"
+    },
+    "pp2-tp4-lora": {
+      "pairs": [
+        {
+          "baseline": 238.6617361791432,
+          "candidate": 225.47704566270113
+        },
+        {
+          "candidate": 219.72244309820235,
+          "baseline": 237.04884049110115
+        },
+        {
+          "baseline": 240.20320465043187,
+          "candidate": 226.1364194508642
+        },
+        {
+          "candidate": 225.69287460669875,
+          "baseline": 241.9058618079871
+        },
+        {
+          "baseline": 237.69849769957364,
+          "candidate": 222.96978980489075
+        },
+        {
+          "candidate": 224.69177998043597,
+          "baseline": 242.59112670645118
+        }
+      ],
+      "baseline_mean_s": 239.684877922448,
+      "candidate_mean_s": 224.11505876729885,
+      "throughput_gain_percent": 6.947243634938194,
+      "time_reduction_percent": 6.495953891670592,
+      "paired_bootstrap95_speed_ratio": [
+        1.063203864329487,
+        1.0758084913855424
+      ],
+      "mean_target_passed": false,
+      "ci_lower_target_passed": false,
+      "baseline": "attention-only adapted local, reference RMSNorm",
+      "storage": "complete synchronous native checkpoint on authorized container local disk"
+    },
+    "pp4-tp2-cpt": {
+      "pairs": [
+        {
+          "baseline": 267.9015195723623,
+          "candidate": 241.78802254609764
+        },
+        {
+          "candidate": 236.37076766230166,
+          "baseline": 267.94488701596856
+        },
+        {
+          "baseline": 263.9482411388308,
+          "candidate": 233.56749174930155
+        },
+        {
+          "candidate": 234.25320867821574,
+          "baseline": 271.4687707517296
+        },
+        {
+          "baseline": 265.1604710575193,
+          "candidate": 238.14599999785423
+        },
+        {
+          "candidate": 234.81910786032677,
+          "baseline": 263.3833389375359
+        }
+      ],
+      "baseline_mean_s": 266.63453807899106,
+      "candidate_mean_s": 236.49076641568294,
+      "throughput_gain_percent": 12.746278478511087,
+      "time_reduction_percent": 11.305276458362634,
+      "paired_bootstrap95_speed_ratio": [
+        1.1153504698724452,
+        1.1416506460141942
+      ],
+      "mean_target_passed": false,
+      "ci_lower_target_passed": false,
+      "baseline": "attention-only adapted local, reference RMSNorm",
+      "storage": "complete synchronous native checkpoint on authorized container local disk"
+    },
+    "pp4-tp2-lora": {
+      "pairs": [
+        {
+          "baseline": 194.29860384389758,
+          "candidate": 160.97295298799872
+        },
+        {
+          "candidate": 157.13695531524718,
+          "baseline": 167.0479697138071
+        },
+        {
+          "baseline": 165.98093873634934,
+          "candidate": 157.49054158478975
+        },
+        {
+          "candidate": 158.2337217591703,
+          "baseline": 167.34432409517467
+        },
+        {
+          "baseline": 165.47421883419156,
+          "candidate": 158.42654332891107
+        },
+        {
+          "candidate": 157.7780502513051,
+          "baseline": 165.83221789821982
+        }
+      ],
+      "baseline_mean_s": 170.99637885360667,
+      "candidate_mean_s": 158.33979420457035,
+      "throughput_gain_percent": 7.993306239039555,
+      "time_reduction_percent": 7.401668230572223,
+      "paired_bootstrap95_speed_ratio": [
+        1.0502261793907333,
+        1.1319024517848435
+      ],
+      "mean_target_passed": false,
+      "ci_lower_target_passed": false,
+      "baseline": "attention-only adapted local, reference RMSNorm",
+      "storage": "complete synchronous native checkpoint on authorized container local disk"
+    },
+    "tp8-cpt": {
+      "pairs": [
+        {
+          "baseline": 432.44566805288196,
+          "candidate": 391.22941458038986
+        },
+        {
+          "candidate": 394.04761434718966,
+          "baseline": 428.91115863621235
+        },
+        {
+          "baseline": 427.81024318002164,
+          "candidate": 394.149310849607
+        },
+        {
+          "candidate": 391.3266391456127,
+          "baseline": 427.82427737116814
+        },
+        {
+          "baseline": 490.4503762219101,
+          "candidate": 389.5688264388591
+        },
+        {
+          "candidate": 391.2648699451238,
+          "baseline": 431.71665180660784
+        }
+      ],
+      "baseline_mean_s": 439.859729211467,
+      "candidate_mean_s": 391.93111255113035,
+      "throughput_gain_percent": 12.228836937277855,
+      "time_reduction_percent": 10.896341146359978,
+      "paired_bootstrap95_speed_ratio": [
+        1.090528004102159,
+        1.178405594826059
+      ],
+      "mean_target_passed": false,
+      "ci_lower_target_passed": false,
+      "baseline": "attention-only adapted local, reference RMSNorm",
+      "storage": "complete synchronous native checkpoint on authorized container local disk"
+    },
+    "tp8-lora": {
+      "pairs": [
+        {
+          "baseline": 410.2166963722557,
+          "candidate": 388.07654114998877
+        },
+        {
+          "candidate": 388.772763075307,
+          "baseline": 412.70575468055904
+        },
+        {
+          "baseline": 413.3359144292772,
+          "candidate": 386.1650411542505
+        },
+        {
+          "candidate": 384.4695333093405,
+          "baseline": 419.99958055466413
+        },
+        {
+          "baseline": 411.5132900942117,
+          "candidate": 386.86803314834833
+        },
+        {
+          "candidate": 387.4242240488529,
+          "baseline": 412.4572124648839
+        }
+      ],
+      "baseline_mean_s": 413.3714080993086,
+      "candidate_mean_s": 386.962689314348,
+      "throughput_gain_percent": 6.8246163039009655,
+      "time_reduction_percent": 6.388617661387985,
+      "paired_bootstrap95_speed_ratio": [
+        1.0609214327726615,
+        1.0787569654991829
+      ],
+      "mean_target_passed": false,
+      "ci_lower_target_passed": false,
+      "baseline": "attention-only adapted local, reference RMSNorm",
+      "storage": "complete synchronous native checkpoint on authorized container local disk"
+    }
+  },
+  "batched_save_and_lora_epilogue_20261115": {
+    "cpt": {
+      "case": "pp4-tp2-cpt",
+      "cycles": [
+        {
+          "baseline": 266.38031531870365,
+          "current": 237.80403084866703,
+          "candidate": 231.6583188418299
+        },
+        {
+          "baseline": 267.6253916490823,
+          "candidate": 236.94236199371517,
+          "current": 238.0807198714465
+        },
+        {
+          "current": 244.4328290000558,
+          "baseline": 276.9365518335253,
+          "candidate": 241.49717041291296
+        },
+        {
+          "current": 244.5305873248726,
+          "candidate": 241.28294502012432,
+          "baseline": 280.1750702839345
+        },
+        {
+          "candidate": 252.73183646053076,
+          "baseline": 269.4901230558753,
+          "current": 243.22153305448592
+        },
+        {
+          "candidate": 234.8345868550241,
+          "current": 240.6419743169099,
+          "baseline": 278.41589405201375
+        }
+      ],
+      "mean_seconds": {
+        "baseline": 273.1705576988558,
+        "current": 241.45194573607296,
+        "candidate": 239.8245365973562
+      },
+      "comparisons": {
+        "baseline_vs_candidate": {
+          "speed_ratio": 1.1390434088797368,
+          "throughput_gain_percent": 13.904340887973676,
+          "time_reduction_percent": 12.207033357621345,
+          "paired_bootstrap95_speed_ratio": [
+            1.1052886097704153,
+            1.1661787111816775
+          ],
+          "faster_cycles": 6,
+          "target_mean_passed": false,
+          "target_ci_lower_passed": false
+        },
+        "current_vs_candidate": {
+          "speed_ratio": 1.0067858325165828,
+          "throughput_gain_percent": 0.6785832516582824,
+          "time_reduction_percent": 0.6740095358335307,
+          "paired_bootstrap95_speed_ratio": [
+            0.9873229277016243,
+            1.0212531600451629
+          ],
+          "faster_cycles": 5,
+          "target_mean_passed": null,
+          "target_ci_lower_passed": null
+        },
+        "baseline_vs_current": {
+          "speed_ratio": 1.131366147686604,
+          "throughput_gain_percent": 13.136614768660394,
+          "time_reduction_percent": 11.611284989852223,
+          "paired_bootstrap95_speed_ratio": [
+            1.1183722044864024,
+            1.1449901364909634
+          ],
+          "faster_cycles": 6,
+          "target_mean_passed": false,
+          "target_ci_lower_passed": false
+        }
+      },
+      "increment_confirmed": false,
+      "scope": "8BI-V150/4B BF16 TP2PP4 S512 MBS1 GBS16 seed1234 no recompute;50steps complete local native save/fsync/process exit; not NAS; no profiler"
+    },
+    "lora": {
+      "case": "pp4-tp2-lora",
+      "cycles": [
+        {
+          "baseline": 181.77872836589813,
+          "current": 162.46992480382323,
+          "candidate": 163.94476678222418
+        },
+        {
+          "baseline": 164.26744269393384,
+          "candidate": 158.44125624001026,
+          "current": 158.82167517021298
+        },
+        {
+          "current": 158.0191835705191,
+          "baseline": 166.49051325954497,
+          "candidate": 162.10271008312702
+        },
+        {
+          "current": 159.0820122435689,
+          "candidate": 161.4630944505334,
+          "baseline": 166.83718250319362
+        },
+        {
+          "candidate": 161.93486727401614,
+          "baseline": 166.95424518175423,
+          "current": 160.28655366413295
+        },
+        {
+          "candidate": 161.06614694185555,
+          "current": 157.49616210721433,
+          "baseline": 172.12968264520168
+        }
+      ],
+      "mean_seconds": {
+        "baseline": 169.7429657749211,
+        "current": 159.36258525991192,
+        "candidate": 161.49214029529443
+      },
+      "comparisons": {
+        "baseline_vs_candidate": {
+          "speed_ratio": 1.0510911891101307,
+          "throughput_gain_percent": 5.109118911013066,
+          "time_reduction_percent": 4.860776081034912,
+          "paired_bootstrap95_speed_ratio": [
+            1.0312837131703898,
+            1.0768193941421509
+          ],
+          "faster_cycles": 6,
+          "target_mean_passed": false,
+          "target_ci_lower_passed": false
+        },
+        "current_vs_candidate": {
+          "speed_ratio": 0.9868132589518689,
+          "throughput_gain_percent": -1.3186741048131112,
+          "time_reduction_percent": -1.3362954873688215,
+          "paired_bootstrap95_speed_ratio": [
+            0.9798026304087809,
+            0.9942304278110603
+          ],
+          "faster_cycles": 1,
+          "target_mean_passed": null,
+          "target_ci_lower_passed": null
+        },
+        "baseline_vs_current": {
+          "speed_ratio": 1.0651368732383408,
+          "throughput_gain_percent": 6.513687323834083,
+          "time_reduction_percent": 6.115352390374474,
+          "paired_bootstrap95_speed_ratio": [
+            1.0427617904502349,
+            1.0914474288570704
+          ],
+          "faster_cycles": 6,
+          "target_mean_passed": false,
+          "target_ci_lower_passed": false
+        }
+      },
+      "increment_confirmed": false,
+      "scope": "8BI-V150/4B BF16 TP2PP4 S512 MBS1 GBS16 seed1234 no recompute;50steps complete local native save/fsync/process exit; not NAS; no profiler"
+    }
+  }
+}

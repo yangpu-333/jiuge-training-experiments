@@ -1,0 +1,66 @@
+{
+  "lora": {
+    "pairs": [
+      {
+        "pair": 1,
+        "current_seconds": 5.660852400586009,
+        "fast_seconds": 5.556980586936698,
+        "ratio": 1.01869213181948
+      },
+      {
+        "pair": 2,
+        "current_seconds": 5.71006467952393,
+        "fast_seconds": 5.462689544679597,
+        "ratio": 1.0452844945371762
+      },
+      {
+        "pair": 3,
+        "current_seconds": 5.656709692906588,
+        "fast_seconds": 5.6021601795218885,
+        "ratio": 1.0097372284327213
+      },
+      {
+        "pair": 4,
+        "current_seconds": 5.661028651846573,
+        "fast_seconds": 5.549944949802011,
+        "ratio": 1.0200152799801239
+      }
+    ],
+    "speed_ratio": 1.0233125294587253,
+    "scalar_failures": [],
+    "measured_gen2": [],
+    "selected": true
+  },
+  "cpt": {
+    "pairs": [
+      {
+        "pair": 1,
+        "current_seconds": 4.94485175111331,
+        "fast_seconds": 4.869391811452806,
+        "ratio": 1.0154967894518208
+      },
+      {
+        "pair": 2,
+        "current_seconds": 4.961749536404386,
+        "fast_seconds": 4.84428573329933,
+        "ratio": 1.0242479097171369
+      },
+      {
+        "pair": 3,
+        "current_seconds": 4.954466465953738,
+        "fast_seconds": 4.862956129107625,
+        "ratio": 1.0188178413328408
+      },
+      {
+        "pair": 4,
+        "current_seconds": 4.918138248194009,
+        "fast_seconds": 4.853300637472421,
+        "ratio": 1.013359487813505
+      }
+    ],
+    "speed_ratio": 1.0179759583710766,
+    "scalar_failures": [],
+    "measured_gen2": [],
+    "selected": true
+  }
+}

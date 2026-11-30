@@ -1,0 +1,32 @@
+{
+  "torch_cpu": "2.11.0+cpu",
+  "qkv": {
+    "ranks": 8,
+    "forward_tensors": 24,
+    "input_gradients": 8,
+    "shape": [
+      512,
+      1,
+      384
+    ],
+    "dtype": "BF16",
+    "scope": "Pinned method and CPU autograd; collectives simulated by concatenation."
+  },
+  "input": {
+    "source_and_receiver": true,
+    "original_broadcasts": 4,
+    "candidate_broadcasts": 2,
+    "payloads_exact": true,
+    "malformed_shape_rejected": true
+  },
+  "history": {
+    "golden_rank_sets": 48,
+    "frozen_files": 48,
+    "cases": 6,
+    "original_prepared_configs": 6,
+    "historical_native_pairs": 6,
+    "historical_timed_pairs": 36,
+    "paired_rank_steps": 14400,
+    "reproduced_bootstrap_intervals": 6
+  }
+}
